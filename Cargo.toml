@@ -1,0 +1,14 @@
+[package]
+name = "string_to_digit"
+version = "0.1.0"
+edition = "2021"
+description = "字符串 ↔ Z³ 可逆编码 + Minecraft CLI"
+
+[[bin]]
+name = "mccli"
+path = "src/bin/mccli.rs"
+
+[dependencies]
+num-bigint = "0.4"
+sha2 = "0.10"
+lazy_static = "1.5"
